@@ -1,0 +1,35 @@
+# Project Scope Statement  
+
+## Project Name  
+Cooking with Hunter – A Beginner-Friendly Recipe Website  
+
+## Project Purpose  
+The purpose of this project is to create a small, professional website prototype dedicated to cooking as a hobby. The website will highlight simple, easy-to-follow recipes and cooking tips for beginners. This project will allow me to demonstrate planning, documentation, and web design skills while building a resource that reflects my personal interests.  
+
+## Description  
+This project will result in a two-page cooking website prototype and a complete project proposal. The site will feature a home page introducing the purpose of the website and a recipe page showcasing at least one or two beginner-friendly recipes. The project proposal will include all supporting planning documentation, housed together in a GitHub repository.  
+
+## Desired Results  
+- A clear and well-structured Project Proposal hosted on GitHub.  
+- A two-page website prototype written in basic HTML and CSS.  
+- Website content focused on cooking as a hobby, specifically recipes and beginner cooking tips.  
+- A simple, user-friendly layout that demonstrates how the final website could be expanded in the future.  
+
+## Exclusions  
+- The website will not include advanced features such as login systems, e-commerce capabilities, or database integration.  
+- The design will not use advanced JavaScript functionality or responsive frameworks beyond basic HTML and CSS.  
+- The website will not contain a large collection of recipes—only a small sample for the prototype.  
+
+## Priorities  
+1. **Content Accuracy** – Recipes and cooking tips will be clear, easy to follow, and beginner friendly.  
+2. **Functional Prototype** – The HTML and CSS code will display a working two-page site.  
+3. **Documentation** – The GitHub repository will contain complete planning documentation and reflect professional organization.  
+4. **Visual Clarity** – The layout will be simple but clean, with readable formatting.  
+
+## Acceptance Criteria  
+- The GitHub repository includes the project proposal and a two-page website prototype.  
+- The prototype website includes at least two pages:  
+  - A **Home Page** introducing the cooking website’s purpose.  
+  - A **Recipes Page** displaying one or two beginner recipes.  
+- The website uses basic HTML and CSS and is free of major errors.  
+- The documentation (scope statement, proposal, and repository organization) is complete, professional, and consistent with the project plan.
